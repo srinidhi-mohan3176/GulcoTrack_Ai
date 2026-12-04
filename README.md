@@ -1,56 +1,161 @@
-# Welcome to your Expo app 👋
+# 💚 GlucoTrack AI
+### Your Personal Diabetes Wellness & Lifestyle Companion
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+GlucoTrack AI is an Android-based diabetes wellness and lifestyle tracking application designed to help users organize their daily health routines, monitor glucose readings, track meals and physical activities, and maintain a record of their health progress.
 
-## Get started
+The project was inspired by a personal experience of seeing a family member manage diabetes. It aims to make everyday diabetes management more organized and accessible through technology.
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+- **Health Profile:** Maintain personal health information.
+- **Glucose Tracking:** Record and monitor blood glucose readings.
+- **Meal Tracking:** Maintain daily food and meal records.
+- **Activity Tracking:** Log walking, exercise, and physical activities.
+- **Diet & Lifestyle:** Organize daily wellness routines.
+- **Health Reports:** Upload reports and maintain health records.
+- **Progress Monitoring:** Review recorded health information and trends.
+- **AI Integration:** AI-assisted wellness guidance, where enabled.
 
-2. Start the app
+*Feature availability depends on the current application implementation and configuration.*
 
-   ```bash
-   npx expo start
-   ```
+## 🛠️ Tech Stack
 
-In the output, you'll find options to open the app in a
+| Technology | Purpose |
+|---|---|
+| React Native | Mobile application development |
+| Expo | Development and Android build environment |
+| JavaScript / TypeScript | Application logic |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Data storage |
+| Firebase Storage | File storage, where enabled |
+| AI Integration | AI-assisted wellness functionality |
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📂 Project Structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+GlucoTrackAI/
+│
+├── mobile/
+│   ├── src/
+│   ├── assets/
+│   ├── app.json
+│   ├── eas.json
+│   ├── package.json
+│   ├── package-lock.json
+│   └── README.md
+│
+├── firestore.rules
+├── storage.rules
+└── .gitignore
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## 🚀 Getting Started
 
-### Other setup steps
+### Prerequisites
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- Node.js
+- npm
+- Git
+- Expo-compatible development environment
+- Firebase project
 
-## Learn more
+### 1. Clone the repository
 
-To learn more about developing your project with Expo, look at the following resources:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+git clone https://github.com/srinidhi-mohan3176/GulcoTrack_Ai.git
 
-## Join the community
 
-Join our community of developers creating universal apps.
+### 2. Navigate to the mobile directory
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+cd GulcoTrack_Ai/mobile
+
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the `mobile` directory.
+
+Add the Firebase configuration variables required by the application:
+
+```env
+EXPO_PUBLIC_FIREBASE_API_KEY=
+EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=
+EXPO_PUBLIC_FIREBASE_PROJECT_ID=
+EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET=
+EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+EXPO_PUBLIC_FIREBASE_APP_ID=
+
+EXPO_PUBLIC_ENABLE_STORAGE=false
+EXPO_PUBLIC_ENABLE_AI=false
+EXPO_PUBLIC_FUNCTIONS_REGION=
+```
+
+Fill in the values from your Firebase project and configure optional services according to your implementation.
+
+**Security:** Never commit your actual `.env` file, service-account credentials, or private API secrets. The `EXPO_PUBLIC_` variables are bundled into the client app and should not be treated as private secrets.
+
+### 5. Start the application
+
+```bash
+npx expo start
+```
+
+Follow the Expo instructions to run the application on a compatible device or emulator.
+
+## 🔐 Firebase Configuration
+
+The application can use Firebase services for backend functionality.
+
+Before running the application:
+
+1. Create a Firebase project.
+2. Register your Android application.
+3. Configure Firebase Authentication if used.
+4. Set up Cloud Firestore.
+5. Configure Firebase Storage if enabled.
+6. Review and deploy the Firestore and Storage security rules.
+7. Add the required environment variables locally.
+
+## 🎯 Project Objective
+
+The main objective of GlucoTrack AI is to provide a simple digital platform for organizing diabetes-related daily wellness information.
+
+It focuses on:
+
+- Better organization of daily health records.
+- Consistent tracking of glucose readings.
+- Food and physical activity logging.
+- Accessible health progress monitoring.
+- AI-assisted wellness support.
+
+## 🔮 Future Enhancements
+
+- Advanced glucose trend visualization.
+- Personalized meal and lifestyle recommendations.
+- Improved health report analysis.
+- More detailed progress dashboards.
+- Enhanced reminders and notifications.
+- Additional AI-powered wellness features.
+
+## ⚠️ Medical Disclaimer
+
+GlucoTrack AI is a wellness tracking and educational application. It is not intended to diagnose, treat, cure, or prevent any medical condition.
+
+AI-generated suggestions are informational only and should not replace professional medical advice. Users should consult qualified healthcare professionals for medical decisions.
+
+## 👩‍💻 Developer
+
+**Developed as an independent Android application project.**
+
+Inspired by a personal family experience and built with the goal of making everyday diabetes wellness tracking more organized through technology.
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
